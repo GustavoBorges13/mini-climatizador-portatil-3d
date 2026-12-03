@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Alunos: Alfredo Ribeiro; Gustavo Silva; Pedro Henrique 
+
 # Mini Climatizador Portátil em Impressão 3D
 
 Protótipo funcional de um mini climatizador de bancada baseado em troca térmica indireta com garrafa congelada e controle eletrônico de velocidade via PWM 12 V. O projeto foi modelado manualmente sob medida no **Onshape** e fabricado por manufatura aditiva (FDM) em filamento **PLA** como parte do Projeto Integrador da disciplina de **Impressão 3D com Inteligência Artificial** na **Universidade Federal de Catalão (UFCAT)**.
