@@ -1,0 +1,12 @@
+# Arquivos temporários do sistema operacional e editores
+.DS_Store
+Thumbs.db
+*~
+~$*
+.#*
+*.swp
+*.bak
+
+# Caches e saídas temporárias
+__pycache__/
+*.pyc
